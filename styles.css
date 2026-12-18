@@ -61,3 +61,15 @@ ruby rt{font-size:.52em;color:#5a6a7f}
 
 .option.flag-option{align-items:center}
 .option .option-flag{width:88px;height:59px;object-fit:cover;border-radius:7px;border:1px solid #d8dee6;background:#fff}
+
+/* country encyclopedia: cards across, photos shown whole */
+.country-items{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.country-category{display:flex;flex-direction:column;padding:14px}
+.country-category h3{font-size:18px;margin:0 0 10px}
+.country-category-grid{flex:1;display:grid;grid-template-columns:1fr}
+.country-item{display:flex;flex-direction:column;height:100%}
+.country-item img{width:100%;height:170px;object-fit:contain;background:#eef2f7;padding:6px}
+.country-item>div{padding:11px 12px}
+.country-item strong{font-size:17px}
+@media(max-width:900px){.country-items{grid-template-columns:repeat(2,minmax(0,1fr))}.country-item img{height:160px}}
+@media(max-width:520px){.country-items{gap:10px}.country-category{padding:10px}.country-category h3{font-size:15px}.country-item img{height:110px;padding:4px}.country-item>div{padding:9px 10px}.country-item strong{font-size:15px}.country-item .item-desc{font-size:12.5px;line-height:1.6}}
